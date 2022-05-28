@@ -12,8 +12,8 @@ The project has the following models:
   - Objekt; each can be associated with a single `Location`.
 - `Task`
   - Task; each is associated with a single `Objekt`.
-- `Log`
-  - Log; each change to the task is associated with a single `Task`.
+- `Journal`
+  - Journal; each change to the task is associated with a single `Task`.
 
 
 ### Model hierarchy
@@ -23,24 +23,13 @@ The project has the following models:
     1           1
     |           |
     n           n
-  Group      Objekt
+  Group      Objekt 1 - n Sensor
+                1            1
+                |            |
+                n            n
+              Task        Trigger
                 1
                 |
                 n
-              Task
-                1
-                |
-                n
-               Log
+             Journal
 ```
-
-## Location
-
-| Field | Type | Parameters |
-| ----- | ---- | ---------- |
-| id | Integer | |
-| name | Char | max_length=200 |
-| description | Text | blank=True |
-| status | Char | max_length=10, choices=STATUS |
-| created_at | DateTime | auto_now_add=True |
-| updated_at | DateTime | auto_now=True |
