@@ -13,7 +13,6 @@ The Objector wants to improve your objects stamina - by applying maintenance and
 
 # Apps
 
-* Group: Manage groups and group membership.
-* Location: Keep track of locations and their Object status.
-* Object: Enhance the lifetime of an Object by applying maintenance.
-* Task: See what needs to be done to maintain an Object.
+* Common: Take care of users, Dashboards and Error-pages
+* Inventory: Keep track of locations, objects and sensors.
+* Maintenance: Organize tasks, write journals and setup triggers.
